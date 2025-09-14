@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paneer Butter Masala - AR View</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.1/model-viewer.min.js"></script>
+  <style>
+    body {
+      text-align: center;
+      background: #fff8f0;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    model-viewer {
+      width: 100%;
+      height: 500px;
+      max-width: 400px;
+      margin: 20px auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h2>Paneer Butter Masala</h2>
+
+  <!-- This supports AR placement on table -->
+  <model-viewer src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+                alt="Food Item"
+                ar
+                ar-modes="webxr scene-viewer quick-look"
+                camera-controls
+                auto-rotate>
+  </model-viewer>
+
+  <p><strong>Tap the AR icon</strong> to place it on your table!</p>
+</body>
+</html>
